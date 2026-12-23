@@ -1,0 +1,6 @@
+scalar: CCR/gauge exact, q-only & diagonal controls detected, two-copy Schwarz expectation -5504/625, single-copy Schwarz defect 0 and M_2(A) square exact
+fermions: CAR pairs 36, even Clifford words 32, ungraded control detected, exact LDL* PSD Choi: fock_vacuum(rank=4,trace=8), tracial(rank=32,trace=8)
+support: labelled causal orders 357 valid triples 13540 hypotheses independently needed [0, 1, 2] 1+1D disconnected bilocal margin 1/2
+symplectic extension: exact Sp(10) lift verified (dim U_1=3 -> dim S_1=6 -> dim S=10)
+UV obstruction bounds (exact Q): d=1 upper(32)=0.4281 (<4/5, tail<1e-5), d=2 lower increments (0.2481, 0.2599), d=3 lower doubling ratio 2.0495 (>2)
+ALL 5 EXACT VERIFICATION CHECKS PASSED.
